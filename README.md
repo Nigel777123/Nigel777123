@@ -81,9 +81,8 @@ Stack references: [portfolio](https://github.com/Nigel777123/personal-portfolio)
 <summary><strong>Read the race log — experience & milestones</strong></summary>
 
 - **2026:** Technical Representative at CRCE, following event management experience with IEEExCRCE.
-- **2025:** Began B.Tech in Electronics and Computer Science at CRCE.
-- **2024:** Released *Golden Days* with friends, drawing on experimentation, AI, and independently learned music production skills.
-- **2023:** Achieved verified artist status on Spotify.
+- **2025:** Began B.Tech in Electronics and Computer Science at CRCE. 
+- **2024:** Achieved verified artist status on Spotify.
 
 </details>
 
