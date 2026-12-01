@@ -75,17 +75,6 @@ Stack references: [portfolio](https://github.com/Nigel777123/personal-portfolio)
 
 ### 04 / CAREER LAP CHART
 
-<img src="./assets/garage/career-laps-v2.gif" width="100%" alt="Realistic animated career lap chart: Spotify verified in 2023, released Golden Days in 2024, started B.Tech ECS in 2025, Technical Representative at CRCE in 2026." />
-
-<details>
-<summary><strong>Read the race log — experience & milestones</strong></summary>
-
-- **2026:** Technical Representative at CRCE, following event management experience with IEEExCRCE.
-- **2025:** Began B.Tech in Electronics and Computer Science at CRCE. 
-- **2024:** Achieved verified artist status on Spotify.
-
-</details>
-
 <img src="./assets/garage/off-track-v2.gif" width="100%" alt="Realistic garage panel for guitar, music production, generative AI, and event management, with an animated audio equalizer." />
 
 <details>
