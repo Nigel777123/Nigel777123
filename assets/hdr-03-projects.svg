@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 44" width="900" height="44" role="img" aria-label="03 / PROJECTS">
-  <rect x="0" y="0" width="900" height="44" rx="6" fill="#0b1021" stroke="#222d52" stroke-width="1"/>
-  <rect x="0" y="0" width="5" height="44" rx="2" fill="#e10600"/>
-  <rect x="18" y="11" width="34" height="22" rx="4" fill="#e10600"/>
-  <text x="35" y="26" fill="#f0f4fa" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" text-anchor="middle">03</text>
-  <text x="64" y="27" fill="#f0f4fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">PROJECTS</text>
-  <text x="880" y="26" fill="#8e9bb5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" text-anchor="end">STARTING GRID  //  P1–P4</text>
-</svg>
