@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" width="900" alt="Nigel Fernandes — Driver #19. Engineering curiosity. Creative instinct. Electronics & Computer Science, CRCE, Mumbai." />
+  <img src="./assets/hero-banner.svg" width="900" alt="Nigel Fernandes — Driver #19. Creative instinct. Electronics & Computer Science, CRCE, Mumbai." />
 </div>
 
 <p align="center">
