@@ -73,7 +73,7 @@
         <img src="https://img.shields.io/badge/BACKEND%20%26%20DB-e10600?style=for-the-badge" alt="Backend and Database" />
       </td>
       <td align="left">
-        <img src="https://skillicons.dev/icons?i=nodejs,express,sqlite&theme=dark" height="36" alt="Node.js, Express, SQLite" />
+        <img src="https://skillicons.dev/icons?i=nodejs,express,sqlite,firebase,supabase&theme=dark" height="36" alt="Node.js, Express, SQLite, Firebase, Supabase" />
       </td>
     </tr>
     <tr>
