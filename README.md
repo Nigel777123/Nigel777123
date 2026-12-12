@@ -1,29 +1,106 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,65:161b22,100:e10600&height=210&section=header&text=NIGEL%20FERNANDES&fontSize=44&fontColor=f0f6fc&fontAlignY=38&desc=Engineering%20curiosity.%20Creative%20instinct.&descAlignY=60&descSize=16" width="100%" alt="Nigel Fernandes — Engineering curiosity. Creative instinct." />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,65:161b22,100:e10600&height=240&section=header&text=NIGEL%20FERNANDES&fontSize=54&fontColor=f0f6fc&fontAlignY=40" width="100%" alt="Nigel Fernandes" />
 </div>
 
-<p align="center">
-  <strong>Lights out and away we go. 🏁</strong><br />
-  ECS student at CRCE, Mumbai — building across web development, design, and creative tech, with music and events off track.
-</p>
+<h2 align="center">LIGHTS OUT AND AWAY WE GO 🏁</h2>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="left">
+        <img src="https://img.shields.io/badge/TEAM-e10600?style=for-the-badge&labelColor=0d1117" alt="Team" />
+      </td>
+      <td align="left"><strong>CRCE &nbsp;·&nbsp; B.Tech ECS</strong></td>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://img.shields.io/badge/BASE-e10600?style=for-the-badge&labelColor=0d1117" alt="Base" />
+      </td>
+      <td align="left"><strong>Mumbai, India</strong></td>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://img.shields.io/badge/DISCIPLINES-e10600?style=for-the-badge&labelColor=0d1117" alt="Disciplines" />
+      </td>
+      <td align="left"><strong>Web · Design · Creative Tech</strong></td>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://img.shields.io/badge/OFF%20TRACK-e10600?style=for-the-badge&labelColor=0d1117" alt="Off Track" />
+      </td>
+      <td align="left"><strong>Music &amp; Events</strong></td>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://img.shields.io/badge/STATUS-e10600?style=for-the-badge&labelColor=0d1117" alt="Status" />
+      </td>
+      <td align="left"><strong>Building web &amp; creative tech projects</strong></td>
+    </tr>
+  </table>
+</div>
+
+---
 
 <br />
 
-<h3 align="center">GARAGE</h3>
+<h3 align="center">THE GARAGE</h3>
+<p align="center"><sub>TECH STACK</sub></p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vite,nodejs,express,sqlite,py,figma,git,github,vercel,vscode&theme=dark" alt="Tech stack: React, Next.js, TypeScript, Tailwind CSS, Vite, Node.js, Express, SQLite, Python, Figma, Git, GitHub, Vercel, VS Code" />
-</p>
+<div align="center">
+  <table>
+    <tr>
+      <td align="left">
+        <img src="https://img.shields.io/badge/LANGUAGES-e10600?style=for-the-badge" alt="Languages" />
+      </td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=ts,py&theme=dark" height="36" alt="TypeScript, Python" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://img.shields.io/badge/FRONTEND-e10600?style=for-the-badge" alt="Frontend" />
+      </td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark" height="36" alt="React, Next.js, Tailwind CSS, Vite" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://img.shields.io/badge/BACKEND%20%26%20DB-e10600?style=for-the-badge" alt="Backend and Database" />
+      </td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=nodejs,express,sqlite&theme=dark" height="36" alt="Node.js, Express, SQLite" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://img.shields.io/badge/DESIGN-e10600?style=for-the-badge" alt="Design" />
+      </td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=figma&theme=dark" height="36" alt="Figma" />
+      </td>
+    </tr>
+    <tr>
+      <td align="left">
+        <img src="https://img.shields.io/badge/TOOLS-e10600?style=for-the-badge" alt="Tools" />
+      </td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&theme=dark" height="36" alt="Git, GitHub, Vercel, VS Code" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 <br />
 
-<h3 align="center">TEAM RADIO</h3>
+<h3 align="center">📻 TEAM RADIO</h3>
+<p align="center"><sub>CHANNEL OPEN &nbsp;/&nbsp; PIT WALL TO DRIVER</sub></p>
 
 <p align="center">
-  <a href="https://nigelferns.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=flat-square&logo=vercel&logoColor=f0f6fc&labelColor=e10600" alt="Portfolio" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/nigelferns/"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=flat-square&logo=linkedin&logoColor=f0f6fc&labelColor=161b22" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:nigelferns2211@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0d1117?style=flat-square&logo=gmail&logoColor=e10600&labelColor=161b22" alt="Email" /></a>&nbsp;
-  <a href="https://github.com/Nigel777123"><img src="https://img.shields.io/badge/GITHUB-0d1117?style=flat-square&logo=github&logoColor=f0f6fc&labelColor=161b22" alt="GitHub" /></a>
+  <a href="https://nigelferns.vercel.app"><img src="https://img.shields.io/badge/CH__01-PORTFOLIO-0d1117?style=for-the-badge&logo=vercel&logoColor=f0f6fc&labelColor=e10600" alt="Channel 01 — Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/nigelferns/"><img src="https://img.shields.io/badge/CH__02-LINKEDIN-0d1117?style=for-the-badge&labelColor=e10600" alt="Channel 02 — LinkedIn" /></a>&nbsp;
+  <a href="mailto:nigelferns2211@gmail.com"><img src="https://img.shields.io/badge/CH__03-EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=f0f6fc&labelColor=e10600" alt="Channel 03 — Email" /></a>&nbsp;
+  <a href="https://github.com/Nigel777123"><img src="https://img.shields.io/badge/CH__04-GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=f0f6fc&labelColor=e10600" alt="Channel 04 — GitHub" /></a>
 </p>
 
 <br />
@@ -57,5 +134,5 @@
 <br />
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e10600,35:161b22,100:0d1117&height=110&section=footer&text=THE%20NEXT%20LAP%20STARTS%20HERE&fontSize=14&fontColor=f0f6fc&fontAlignY=68" width="100%" alt="The next lap starts here" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e10600,35:161b22,100:0d1117&height=160&section=footer&text=THE%20NEXT%20LAP%20STARTS%20HERE&fontSize=20&fontColor=f0f6fc&fontAlignY=66" width="100%" alt="The next lap starts here" />
 </div>
