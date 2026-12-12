@@ -2,6 +2,10 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,65:161b22,100:e10600&height=240&section=header&text=NIGEL%20FERNANDES&fontSize=54&fontColor=f0f6fc&fontAlignY=40" width="100%" alt="Nigel Fernandes" />
 </div>
 
+<div align="center">
+  <img src="assets/racecar-banner.svg" width="900" alt="Start lights go out and a red Formula 1 car races across the screen" />
+</div>
+
 <h2 align="center">LIGHTS OUT AND AWAY WE GO 🏁</h2>
 
 <div align="center">

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="900" height="110" role="img" aria-label="Start lights go out and a red Formula 1 car races across the screen">
+  <style>
+    /* 6-second cycle:
+       0.0s–2.5s (0%–42%): 5 lights turn red sequentially
+       2.5s–3.0s (42%–50%): hold all 5 red
+       3.0s (50%): LIGHTS OUT!
+       3.0s–5.2s (50%–87%): red F1 car blasts across the track
+       5.2s–6.0s (87%–100%): brief pause before next lap
+    */
+    .l1 { animation: light1 6s linear infinite; }
+    .l2 { animation: light2 6s linear infinite; }
+    .l3 { animation: light3 6s linear infinite; }
+    .l4 { animation: light4 6s linear infinite; }
+    .l5 { animation: light5 6s linear infinite; }
+
+    @keyframes light1 {
+      0%, 4.9% { fill: #1c2128; }
+      5%, 49.9% { fill: #e10600; }
+      50%, 100% { fill: #1c2128; }
+    }
+    @keyframes light2 {
+      0%, 12.9% { fill: #1c2128; }
+      13%, 49.9% { fill: #e10600; }
+      50%, 100% { fill: #1c2128; }
+    }
+    @keyframes light3 {
+      0%, 20.9% { fill: #1c2128; }
+      21%, 49.9% { fill: #e10600; }
+      50%, 100% { fill: #1c2128; }
+    }
+    @keyframes light4 {
+      0%, 28.9% { fill: #1c2128; }
+      29%, 49.9% { fill: #e10600; }
+      50%, 100% { fill: #1c2128; }
+    }
+    @keyframes light5 {
+      0%, 36.9% { fill: #1c2128; }
+      37%, 49.9% { fill: #e10600; }
+      50%, 100% { fill: #1c2128; }
+    }
+
+    .car {
+      transform: translateX(-200px);
+      animation: race 6s cubic-bezier(0.22, 0.05, 0.35, 1) infinite;
+    }
+
+    @keyframes race {
+      0%, 50% { transform: translateX(-200px); opacity: 0; }
+      51% { opacity: 1; }
+      86% { transform: translateX(960px); opacity: 1; }
+      87%, 100% { transform: translateX(960px); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .l1, .l2, .l3, .l4, .l5 { animation: none; fill: #e10600; }
+      .car { animation: none; transform: translateX(370px); opacity: 1; }
+    }
+  </style>
+
+  <!-- 5 Start Lights (centered at top) -->
+  <g transform="translate(382, 22)">
+    <circle cx="12" cy="0" r="11" fill="#1c2128" stroke="#30363d" stroke-width="2" class="l1"/>
+    <circle cx="40" cy="0" r="11" fill="#1c2128" stroke="#30363d" stroke-width="2" class="l2"/>
+    <circle cx="68" cy="0" r="11" fill="#1c2128" stroke="#30363d" stroke-width="2" class="l3"/>
+    <circle cx="96" cy="0" r="11" fill="#1c2128" stroke="#30363d" stroke-width="2" class="l4"/>
+    <circle cx="124" cy="0" r="11" fill="#1c2128" stroke="#30363d" stroke-width="2" class="l5"/>
+  </g>
+
+  <!-- Asphalt Track Strip -->
+  <rect x="0" y="84" width="900" height="18" fill="#161b22"/>
+  <line x1="0" y1="93" x2="900" y2="93" stroke="#8b949e" stroke-width="2" stroke-dasharray="24 22"/>
+
+  <!-- Red & White F1 Kerbs -->
+  <rect x="0" y="102" width="900" height="8" fill="#f0f6fc"/>
+  <g fill="#e10600">
+    <rect x="0" y="102" width="26" height="8"/>
+    <rect x="52" y="102" width="26" height="8"/>
+    <rect x="104" y="102" width="26" height="8"/>
+    <rect x="156" y="102" width="26" height="8"/>
+    <rect x="208" y="102" width="26" height="8"/>
+    <rect x="260" y="102" width="26" height="8"/>
+    <rect x="312" y="102" width="26" height="8"/>
+    <rect x="364" y="102" width="26" height="8"/>
+    <rect x="416" y="102" width="26" height="8"/>
+    <rect x="468" y="102" width="26" height="8"/>
+    <rect x="520" y="102" width="26" height="8"/>
+    <rect x="572" y="102" width="26" height="8"/>
+    <rect x="624" y="102" width="26" height="8"/>
+    <rect x="676" y="102" width="26" height="8"/>
+    <rect x="728" y="102" width="26" height="8"/>
+    <rect x="780" y="102" width="26" height="8"/>
+    <rect x="832" y="102" width="26" height="8"/>
+    <rect x="884" y="102" width="16" height="8"/>
+  </g>
+
+  <!-- Racing Red Formula 1 Car -->
+  <g class="car">
+    <g transform="translate(0, 50)">
+      <!-- Subtle speed trails -->
+      <line x1="-38" y1="24" x2="-6" y2="24" stroke="#e10600" stroke-width="2" stroke-opacity="0.7" stroke-linecap="round"/>
+      <line x1="-26" y1="30" x2="-4" y2="30" stroke="#8b949e" stroke-width="1.5" stroke-opacity="0.5" stroke-linecap="round"/>
+
+      <!-- Rear Wing -->
+      <path d="M 4 8 L 22 8 L 25 14 L 7 14 Z" fill="#e10600"/>
+      <path d="M 3 7 L 12 7 L 16 28 L 7 28 Z" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+      <!-- Floor & Diffuser -->
+      <rect x="16" y="34" width="128" height="4" rx="1.5" fill="#0d1117"/>
+
+      <!-- Main Red Body & Nose -->
+      <path d="M 16 28 L 26 16 L 58 13 L 78 8 L 90 8 L 96 17 L 124 22 L 154 29 L 166 33 L 164 36 L 140 36 L 20 35 Z" fill="#e10600"/>
+
+      <!-- Sidepod dark accent -->
+      <path d="M 56 24 L 106 23 L 110 30 L 52 31 Z" fill="#161b22"/>
+      <line x1="58" y1="27" x2="106" y2="27" stroke="#f0f6fc" stroke-width="1.2" stroke-opacity="0.8"/>
+
+      <!-- Cockpit, Helmet & Halo -->
+      <circle cx="96" cy="17" r="3.5" fill="#f0f6fc"/>
+      <path d="M 86 18 Q 100 12 114 21" fill="none" stroke="#0d1117" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Front Wing -->
+      <path d="M 148 34 L 172 33 L 173 37 L 147 38 Z" fill="#0d1117" stroke="#30363d" stroke-width="0.8"/>
+      <rect x="167" y="30" width="4" height="8" rx="1" fill="#e10600"/>
+
+      <!-- Rear Tire -->
+      <circle cx="34" cy="31" r="11" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+      <circle cx="34" cy="31" r="7.5" fill="none" stroke="#e10600" stroke-width="1.4" stroke-dasharray="14 5"/>
+      <circle cx="34" cy="31" r="4.5" fill="#161b22"/>
+
+      <!-- Front Tire -->
+      <circle cx="136" cy="31" r="10.5" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+      <circle cx="136" cy="31" r="7" fill="none" stroke="#e10600" stroke-width="1.4" stroke-dasharray="13 5"/>
+      <circle cx="136" cy="31" r="4.2" fill="#161b22"/>
+    </g>
+  </g>
+</svg>
