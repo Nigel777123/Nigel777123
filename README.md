@@ -6,7 +6,7 @@
   <img src="assets/racecar-banner.svg" width="900" alt="Start lights go out and a red Formula 1 car races across the screen" />
 </div>
 
-<h2 align="center">LIGHTS OUT AND AWAY WE GO 🏁</h2>
+<br />
 
 <div align="center">
   <table>
