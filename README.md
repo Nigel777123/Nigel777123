@@ -128,10 +128,10 @@
 
 | Pos | Project | Description | Stack |
 | :---: | :--- | :--- | :--- |
-| **`P1`** | **[personal-portfolio](https://github.com/Nigel777123/personal-portfolio)** | *[TODO: Add one-line description]* | `TypeScript` |
-| **`P2`** | **[Campus_Reconnect](https://github.com/Nigel777123/Campus_Reconnect)** | Interactive web platform to help students report, search, and recover lost items on campus. | `TypeScript` |
-| **`P3`** | **[ASL_detect](https://github.com/Nigel777123/ASL_detect)** | *[TODO: Add one-line description]* | `HTML` |
-| **`P4`** | **[QR-GPT](https://github.com/Nigel777123/QR-GPT)** | *[TODO: Add one-line description]* | `TypeScript` |
+| **`P1`** | **[personal-portfolio](https://github.com/Nigel777123/personal-portfolio)** | F1-inspired developer portfolio with scroll-synced telemetry HUD, Lenis smooth scroll, and Framer Motion. | `TypeScript` |
+| **`P2`** | **[Campus_Reconnect](https://github.com/Nigel777123/Campus_Reconnect)** | Full-stack campus lost & found platform with verification-based claims, messaging, and admin moderation. | `TypeScript` |
+| **`P3`** | **[ASL_detect](https://github.com/Nigel777123/ASL_detect)** | 100% client-side American Sign Language translator using MediaPipe Hands and Web Speech synthesis. | `HTML` |
+| **`P4`** | **[QR-GPT](https://github.com/Nigel777123/QR-GPT)** | AI-styled QR code generator built with Next.js App Router, Replicate, Vercel Blob, and Vercel KV. | `TypeScript` |
 
 </div>
 
