@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,65:161b22,100:e10600&height=240&section=header&text=NIGEL%20FERNANDES&fontSize=54&fontColor=f0f6fc&fontAlignY=40" width="100%" alt="Nigel Fernandes" />
+  <img src="assets/header-glitch.svg" width="100%" alt="Nigel Fernandes" />
 </div>
 
 <div align="center">

@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Nigel Fernandes — glitch motorsport header">
+  <defs>
+    <linearGradient id="wave-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="62%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#e10600"/>
+    </linearGradient>
+
+    <linearGradient id="wave-bg-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0.7"/>
+      <stop offset="55%" stop-color="#161b22" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e10600" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <!-- Subtle CRT scanlines -->
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="4" height="1" fill="#ffffff" fill-opacity="0.035"/>
+    </pattern>
+
+    <!-- Horizontal slice clipPaths for true SVG glitch splits -->
+    <clipPath id="slice-top">
+      <rect x="0" y="42" width="900" height="26"/>
+    </clipPath>
+    <clipPath id="slice-mid">
+      <rect x="0" y="68" width="900" height="24"/>
+    </clipPath>
+    <clipPath id="slice-bot">
+      <rect x="0" y="92" width="900" height="32"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title-font {
+      font-family: 'Impact', 'Arial Black', 'Franklin Gothic Heavy', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 66px;
+      font-weight: 900;
+      letter-spacing: 5px;
+      text-anchor: middle;
+    }
+
+    .main-text {
+      animation: main-jitter 3.4s infinite;
+    }
+
+    .glitch-red {
+      animation: red-shift 3.4s infinite;
+    }
+
+    .glitch-cyan {
+      animation: cyan-shift 3.4s infinite;
+    }
+
+    .slice-a {
+      animation: slice-top-anim 3.4s infinite;
+    }
+
+    .slice-b {
+      animation: slice-mid-anim 3.4s infinite;
+    }
+
+    .slice-c {
+      animation: slice-bot-anim 3.4s infinite;
+    }
+
+    .scan-bar {
+      animation: scan-flash 3.4s infinite;
+    }
+
+    @keyframes main-jitter {
+      0%, 74%, 100% { transform: translate(0, 0); }
+      75% { transform: translate(-2px, 1px); }
+      77% { transform: translate(2px, -1px); }
+      79% { transform: translate(0, 0); }
+      88% { transform: translate(1.5px, 0); }
+      90% { transform: translate(-1.5px, 0.5px); }
+      92% { transform: translate(0, 0); }
+    }
+
+    @keyframes red-shift {
+      0%, 72%, 100% { transform: translate(0, 0); opacity: 0; }
+      73% { transform: translate(-7px, -2px); opacity: 0.9; }
+      76% { transform: translate(5px, 1px); opacity: 0.85; }
+      79% { transform: translate(-4px, 0); opacity: 0.7; }
+      81% { transform: translate(0, 0); opacity: 0; }
+      87% { transform: translate(-9px, 1px); opacity: 0.95; }
+      90% { transform: translate(4px, -2px); opacity: 0.8; }
+      93% { transform: translate(0, 0); opacity: 0; }
+    }
+
+    @keyframes cyan-shift {
+      0%, 72%, 100% { transform: translate(0, 0); opacity: 0; }
+      73% { transform: translate(7px, 2px); opacity: 0.85; }
+      76% { transform: translate(-5px, -1px); opacity: 0.8; }
+      79% { transform: translate(4px, 0); opacity: 0.65; }
+      81% { transform: translate(0, 0); opacity: 0; }
+      87% { transform: translate(9px, -1px); opacity: 0.9; }
+      90% { transform: translate(-4px, 2px); opacity: 0.75; }
+      93% { transform: translate(0, 0); opacity: 0; }
+    }
+
+    @keyframes slice-top-anim {
+      0%, 73%, 100% { transform: translateX(0); opacity: 0; }
+      74% { transform: translateX(-14px); opacity: 0.95; }
+      77% { transform: translateX(10px); opacity: 0.9; }
+      80% { transform: translateX(0); opacity: 0; }
+      88% { transform: translateX(16px); opacity: 0.95; }
+      91% { transform: translateX(0); opacity: 0; }
+    }
+
+    @keyframes slice-mid-anim {
+      0%, 74%, 100% { transform: translateX(0); opacity: 0; }
+      75% { transform: translateX(18px); opacity: 0.95; }
+      78% { transform: translateX(-12px); opacity: 0.85; }
+      80% { transform: translateX(0); opacity: 0; }
+      89% { transform: translateX(-18px); opacity: 0.95; }
+      92% { transform: translateX(0); opacity: 0; }
+    }
+
+    @keyframes slice-bot-anim {
+      0%, 73%, 100% { transform: translateX(0); opacity: 0; }
+      75% { transform: translateX(-10px); opacity: 0.9; }
+      78% { transform: translateX(12px); opacity: 0.85; }
+      81% { transform: translateX(0); opacity: 0; }
+      87% { transform: translateX(14px); opacity: 0.9; }
+      90% { transform: translateX(0); opacity: 0; }
+    }
+
+    @keyframes scan-flash {
+      0%, 73%, 81%, 86%, 93%, 100% { opacity: 0; }
+      75%, 79% { opacity: 0.85; }
+      88%, 91% { opacity: 0.75; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .main-text, .glitch-red, .glitch-cyan, .slice-a, .slice-b, .slice-c, .scan-bar {
+        animation: none;
+      }
+      .glitch-red { transform: translate(-3px, 0); opacity: 0.55; }
+      .glitch-cyan { transform: translate(3px, 0); opacity: 0.45; }
+    }
+  </style>
+
+  <!-- Layered Waving Header (matches capsule-render wave aesthetic) -->
+  <path d="M 0 0 L 900 0 L 900 170 Q 680 225 450 175 T 0 185 Z" fill="url(#wave-bg-2)"/>
+  <path d="M 0 0 L 900 0 L 900 150 Q 675 215 450 165 T 0 170 Z" fill="url(#wave-bg)"/>
+  <path d="M 0 0 L 900 0 L 900 150 Q 675 215 450 165 T 0 170 Z" fill="url(#scanlines)"/>
+
+  <!-- Subtle Top Red Accent Hairline -->
+  <rect x="0" y="0" width="900" height="3" fill="#e10600"/>
+
+  <!-- Subtle Racing Telemetry Accent Under Title -->
+  <rect x="330" y="124" width="240" height="3" rx="1.5" fill="#e10600" fill-opacity="0.85"/>
+  <rect x="576" y="124" width="22" height="3" rx="1.5" fill="#f0f6fc" fill-opacity="0.8"/>
+  <rect x="302" y="124" width="22" height="3" rx="1.5" fill="#f0f6fc" fill-opacity="0.8"/>
+
+  <!-- Skewed Motorsport Display Title + Multi-Layer Glitch -->
+  <g transform="translate(450, 102) skewX(-10)">
+    <!-- Red Chromatic Ghost -->
+    <text x="0" y="0" class="title-font glitch-red" fill="#e10600">NIGEL FERNANDES</text>
+
+    <!-- Cyan Chromatic Ghost -->
+    <text x="0" y="0" class="title-font glitch-cyan" fill="#00e5ff">NIGEL FERNANDES</text>
+
+    <!-- Main Crisp White Display Text -->
+    <text x="0" y="0" class="title-font main-text" fill="#f0f6fc" stroke="#0d1117" stroke-width="1.2" paint-order="stroke">NIGEL FERNANDES</text>
+  </g>
+
+  <!-- Horizontal Glitch Slice Overlays -->
+  <g clip-path="url(#slice-top)">
+    <g class="slice-a">
+      <g transform="translate(450, 102) skewX(-10)">
+        <text x="0" y="0" class="title-font" fill="#e10600">NIGEL FERNANDES</text>
+      </g>
+    </g>
+  </g>
+
+  <g clip-path="url(#slice-mid)">
+    <g class="slice-b">
+      <g transform="translate(450, 102) skewX(-10)">
+        <text x="0" y="0" class="title-font" fill="#00e5ff">NIGEL FERNANDES</text>
+      </g>
+    </g>
+  </g>
+
+  <g clip-path="url(#slice-bot)">
+    <g class="slice-c">
+      <g transform="translate(450, 102) skewX(-10)">
+        <text x="0" y="0" class="title-font" fill="#f0f6fc">NIGEL FERNANDES</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Glitch Scan-Bar Flashes -->
+  <g class="scan-bar">
+    <rect x="140" y="64" width="620" height="2" fill="#e10600" fill-opacity="0.85"/>
+    <rect x="210" y="88" width="480" height="1.5" fill="#00e5ff" fill-opacity="0.8"/>
+    <rect x="175" y="106" width="140" height="2.5" fill="#f0f6fc" fill-opacity="0.7"/>
+  </g>
+</svg>
